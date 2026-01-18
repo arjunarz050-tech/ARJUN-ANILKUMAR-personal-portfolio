@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hobbies | Arjun Anilkumar</title>
+    <meta name="description" content="Arjun Anilkumar's Hobbies - Anime Fan (One Piece) and Sports Enthusiast.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .anime-hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.9)), url('https://w0.peakpx.com/wallpaper/218/594/HD-wallpaper-one-piece-monkey-d-luffy-roronoa-zoro.jpg') center/cover fixed;
+            min-height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .character-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .char-card {
+            background: var(--card-bg);
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: transform 0.3s;
+        }
+
+        .char-card:hover {
+            transform: scale(1.02);
+            border-color: var(--accent-tertiary);
+        }
+
+        .char-img {
+            height: 300px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .char-content {
+            padding: 1.5rem;
+        }
+
+        .quote {
+            font-style: italic;
+            color: var(--text-secondary);
+            margin-top: 1rem;
+            border-left: 3px solid var(--accent-tertiary);
+            padding-left: 1rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">ARJUN <span style="margin-left: 8px;">ARZ</span></div>
+                <button class="mobile-menu-btn">☰</button>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#projects">Work</a></li>
+                    <li><a href="#" class="active" style="color: var(--accent-tertiary);">Hobbies</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hobbies Hero -->
+    <section class="anime-hero">
+        <div class="container">
+            <h1 style="font-size: clamp(2.5rem, 6vw, 4rem);">Beyond The Code</h1>
+            <p class="subtitle" style="margin: 1rem auto;">Where passion meets entertainment. Anime, Sports, and
+                everything in between.</p>
+        </div>
+    </section>
+
+    <!-- Anime Section -->
+    <section class="section-padding">
+        <div class="container">
+            <h2 class="section-title">The One Piece World</h2>
+            <p style="font-size: 1.1rem; color: var(--text-secondary); max-width: 800px;">
+                I am a huge fan of <strong>One Piece</strong>. The journey of the Straw Hat Pirates teaches me about
+                leadership, loyalty, and never giving up on your dreams.
+            </p>
+
+            <div class="character-grid">
+                <!-- Luffy -->
+                <div class="char-card">
+                    <div class="char-img" style="background-image: url('images/luffy.jpg');" title="Monkey D. Luffy">
+                    </div>
+                    <div class="char-content">
+                        <h3 style="color: #ff4d4d;">Monkey D. Luffy</h3>
+                        <p style="color: var(--text-secondary); margin-top: 0.5rem;">Captain of the Straw Hat Pirates.
+                            The man who will become the Pirate King.</p>
+                        <p class="quote">"I don't simply want to be a great pirate. I want to be the King of the
+                            Pirates!"</p>
+                    </div>
+                </div>
+
+                <!-- Zoro -->
+                <div class="char-card">
+                    <div class="char-img" style="background-image: url('images/zoro.jpg');" title="Rorona Zoro"></div>
+                    <div class="char-content">
+                        <h3 style="color: #00b894;">Roronoa Zoro</h3>
+                        <p style="color: var(--text-secondary); margin-top: 0.5rem;">The Combatant. A master swordsman
+                            aiming to be the world's strongest.</p>
+                        <p class="quote">"If I can't even protect my captain's dream, then whatever ambition I have is
+                            nothing but talk!"</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sports Section -->
+    <section class="section-padding" style="background: rgba(255,255,255,0.02);">
+        <div class="container">
+            <h2 class="section-title">Sports & Athletics</h2>
+            <div style="display: flex; gap: 2rem; flex-wrap: wrap; align-items: center;">
+                <div style="flex: 1; min-width: 300px;">
+                    <p style="font-size: 1.1rem; margin-bottom: 1.5rem; color: var(--text-secondary);">
+                        Watching and playing sports is my ultimate stress buster. The adrenaline, the strategy, and the
+                        team spirit fuels my competitive energetic side.
+                    </p>
+                    <ul style="list-style: none;">
+                        <li style="margin-bottom: 1rem; display: flex; align-items: center; gap: 1rem;">
+                            <i class="fas fa-running" style="color: var(--accent-primary); font-size: 1.5rem;"></i>
+                            <span>Active Lifestyle Enthusiast</span>
+                        </li>
+                        <li style="margin-bottom: 1rem; display: flex; align-items: center; gap: 1rem;">
+                            <i class="fas fa-futbol" style="color: var(--accent-primary); font-size: 1.5rem;"></i>
+                            <span>Football / Soccer Fan</span>
+                        </li>
+                        <li style="margin-bottom: 1rem; display: flex; align-items: center; gap: 1rem;">
+                            <i class="fas fa-medal" style="color: var(--accent-primary); font-size: 1.5rem;"></i>
+                            <span>Competitive Spirit</span>
+                        </li>
+                    </ul>
+                </div>
+                <div style="flex: 1; min-width: 300px;">
+                    <!-- Abstract sports visual -->
+                    <div
+                        style="height: 300px; background: linear-gradient(45deg, var(--card-bg), #000); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,0.1);">
+                        <i class="fas fa-trophy" style="font-size: 5rem; color: rgba(255,255,255,0.1);"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Arjun Anilkumar. <a href="index.html" style="color: var(--accent-primary);">Back to
+                    Portfolio</a></p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
